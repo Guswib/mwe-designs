@@ -9,6 +9,8 @@ This electrochemical support the MWE PCB boards for 8 electrodes. It featurs 3 w
 
 ![Electrochemical Cell for MWE PCB boards](./assets/MWE_EC_Cell_v6.png)
 
+STP file and PDF in assets.
+
 
 ## License
 
